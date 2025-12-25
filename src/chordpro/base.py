@@ -207,7 +207,7 @@ class Song(object):
         self.metadata = Metadata()
         self.verses = []
         self.verse_order = []
-        with open(filename) as song_file:
+        with open(filename, encoding='utf-8') as song_file:
             is_verse = False
             current_verse = None
             for line_number, line in enumerate(song_file):
